@@ -42,9 +42,6 @@ banking-transaction-monitoring-system/
 ## Data and limitations
 All data is **synthetic** and generated for demonstration. The `risk_flag` field uses simple illustrative rules (for example, high transaction amount) and is not a real fraud detection model. Do not describe this as production fraud detection or real bank experience.
 
-## Suggested resume bullet (only after you have run and understood it)
-- Built a banking transaction analytics portfolio project using SQL, Python (Pandas), and Power BI to analyze 10,000 synthetic transactions, track channel and monthly KPIs, and review rule-based risk flags.
-
 ## Validation & Improvements
 - Reviewed dashboard visuals for accuracy and readability.
 - Corrected transaction-status label formatting to display exact counts for low-volume categories instead of misleading rounded values (e.g., 489 instead of 0K).
